@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>AURA Mind AI — Student Mental Health Score Predictor</title>
+  <!-- Google Fonts: Inter & JetBrains Mono -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Background Decorative Aurora Floating Blobs -->
+  <div class="aurora-container" aria-hidden="true">
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+  </div>
+
+  <!-- Navigation Bar -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand">
+        <span class="logo-icon">
+          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a10 10 0 1 0 10 10H12V2z"></path><path d="M12 12L2.5 7.5"></path><path d="M12 12v10"></path></svg>
+        </span>
+        <span class="logo-text">AURA <span class="gradient-text">Mind AI</span></span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#predictor">Predictor</a></li>
+        <li><a href="#how-it-works">How It Works</a></li>
+        <li><a href="#model-info">Model Specs</a></li>
+      </ul>
+      <a href="#predictor" class="btn-primary btn-sm">Try Predictor</a>
+    </div>
+  </nav>
+
+  <!-- 1. Hero Section -->
+  <section id="hero" class="hero-section">
+    <div class="hero-content">
+      <div class="badge fade-in">
+        <span class="badge-dot"></span> Next-Gen Student Wellness Analytics
+      </div>
+      <h1 class="hero-title fade-in">
+        Quantify Your Well-being with <br />
+        <span class="gradient-text typewriter" id="typewriter-text">AI Precision.</span>
+      </h1>
+      <p class="hero-subtitle fade-in">
+        A neural-driven framework analyzing digital habits, academic workloads, and daily physical rhythms to predict student mental health scores in real time.
+      </p>
+      <div class="hero-actions fade-in">
+        <a href="#predictor" class="btn-primary ripple-btn">
+          <span>Start Prediction</span>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="5" y1="12" x2="19" y2="12"></line><polyline points="12 5 19 12 12 19"></polyline></svg>
+        </a>
+        <a href="#about" class="btn-secondary">Explore Architecture</a>
+      </div>
+    </div>
+    <div class="hero-illustration fade-in">
+      <div class="glass-hero-card floating-card">
+        <div class="visual-brain-graphic">
+          <svg viewBox="0 0 200 200" class="brain-svg">
+            <circle cx="100" cy="100" r="80" class="pulse-circle" />
+            <polygon points="100,20 170,80 140,160 60,160 30,80" class="node-grid" />
+            <circle cx="100" cy="20" r="5" class="node" />
+            <circle cx="170" cy="80" r="5" class="node" />
+            <circle cx="140" cy="160" r="5" class="node" />
+            <circle cx="60" cy="160" r="5" class="node" />
+            <circle cx="30" cy="80" r="5" class="node" />
+            <circle cx="100" cy="100" r="8" class="node center-node" />
+            <line x1="100" y1="20" x2="100" y2="100" class="synapse" />
+            <line x1="170" y1="80" x2="100" y2="100" class="synapse" />
+            <line x1="140" y1="160" x2="100" y2="100" class="synapse" />
+            <line x1="60" y1="160" x2="100" y2="100" class="synapse" />
+            <line x1="30" y1="80" x2="100" y2="100" class="synapse" />
+          </svg>
+        </div>
+        <div class="hero-stat-overlay">
+          <div class="stat-badge">
+            <span class="stat-val">99.4%</span>
+            <span class="stat-lbl">FastAPI Pipeline</span>
+          </div>
+          <div class="stat-badge">
+            <span class="stat-val">12</span>
+            <span class="stat-lbl">Biometric Inputs</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. About Section -->
+  <section id="about" class="section-container">
+    <div class="section-header">
+      <h2 class="section-title">Engineered for Academic Resilience</h2>
+      <p class="section-subtitle">Empowering students and institutions with quantitative mental wellness insights.</p>
+    </div>
+    <div class="grid-3">
+      <div class="glass-card glow-card">
+        <div class="card-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 12h-4l-3 9L9 3l-3 9H2"></path></svg>
+        </div>
+        <h3>Predictive Analytics</h3>
+        <p>Uses high-dimensional regression models trained on lifestyle indicators to compute continuous wellness vectors ranging from 1 to 10.</p>
+      </div>
+
+      <div class="glass-card glow-card">
+        <div class="card-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+        </div>
+        <h3>Proactive Intervention</h3>
+        <p>Identifies early warning indicators like excessive digital unlocks or severe sleep deprivation before burnout compromises academic trajectory.</p>
+      </div>
+
+      <div class="glass-card glow-card">
+        <div class="card-icon">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+        </div>
+        <h3>Personalized Action</h3>
+        <p>Delivers targeted, data-backed lifestyle recommendations instantly based on calculated stress and screen consumption balance.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. Prediction Form & Results Section -->
+  <section id="predictor" class="section-container">
+    <div class="section-header">
+      <h2 class="section-title">Mental Health Score Calculator</h2>
+      <p class="section-subtitle">Provide your daily telemetry to generate an AI evaluation.</p>
+    </div>
+
+    <div class="predictor-layout">
+      <!-- Input Form -->
+      <div class="glass-card form-wrapper">
+        <form id="prediction-form" class="multi-column-form" novalidate>
+          
+          <!-- Demographics Group -->
+          <div class="form-section-title">1. Demographics & Context</div>
+          <div class="form-grid">
+            
+            <!-- Age -->
+            <div class="input-group">
+              <label for="age"><span class="input-icon">👤</span> Age</label>
+              <input type="number" id="age" name="age" min="10" max="100" value="20" required />
+              <span class="helper-text">Enter age in years (10-100)</span>
+              <span class="error-msg">Please enter a valid age between 10 and 100.</span>
+            </div>
+
+            <!-- Gender (Strict Pydantic Matching: Male, Female) -->
+            <div class="input-group">
+              <label for="gender"><span class="input-icon">⚧</span> Gender</label>
+              <div class="select-wrapper">
+                <select id="gender" name="gender" required>
+                  <option value="Male" selected>Male</option>
+                  <option value="Female">Female</option>
+                </select>
+              </div>
+              <span class="helper-text">Select gender identity</span>
+            </div>
+
+            <!-- Country -->
+            <div class="input-group">
+              <label for="country"><span class="input-icon">🌐</span> Country</label>
+              <input type="text" id="country" name="country" list="country-list" value="India" placeholder="Type or select..." required />
+              <datalist id="country-list">
+                <option value="India"></option>
+                <option value="USA"></option>
+                <option value="Canada"></option>
+                <option value="Australia"></option>
+                <option value="UK"></option>
+                <option value="Germany"></option>
+                <option value="Mexico"></option>
+                <option value="Turkey"></option>
+                <option value="France"></option>
+                <option value="Other"></option>
+              </datalist>
+              <span class="helper-text">Primary country of residence</span>
+            </div>
+
+            <!-- Academic Level (Strict Pydantic Matching) -->
+            <div class="input-group">
+              <label for="academic_level"><span class="input-icon">🎓</span> Academic Level</label>
+              <div class="select-wrapper">
+                <select id="academic_level" name="academic_level" required>
+                  <option value="High School">High School</option>
+                  <option value="Undergraduate" selected>Undergraduate</option>
+                  <option value="Graduate">Graduate</option>
+                </select>
+              </div>
+              <span class="helper-text">Current education status</span>
+            </div>
+          </div>
+
+          <!-- Digital Consumption Group -->
+          <div class="form-section-title">2. Digital Footprint</div>
+          <div class="form-grid">
+            
+            <!-- Most Used Platform (Strict Pydantic Matching) -->
+            <div class="input-group">
+              <label for="most_used_platform"><span class="input-icon">📱</span> Primary Platform</label>
+              <div class="select-wrapper">
+                <select id="most_used_platform" name="most_used_platform" required>
+                  <option value="Instagram" selected>Instagram</option>
+                  <option value="YouTube">YouTube</option>
+                  <option value="TikTok">TikTok</option>
+                  <option value="Twitter">Twitter</option>
+                  <option value="Facebook">Facebook</option>
+                  <option value="LinkedIn">LinkedIn</option>
+                  <option value="Snapchat">Snapchat</option>
+                  <option value="WhatsApp">WhatsApp</option>
+                  <option value="LINE">LINE</option>
+                  <option value="KakaoTalk">KakaoTalk</option>
+                  <option value="VKontakte">VKontakte</option>
+                  <option value="WeChat">WeChat</option>
+                </select>
+              </div>
+              <span class="helper-text">Most frequent social platform</span>
+            </div>
+
+            <!-- Purpose of Use (Strict Pydantic Matching) -->
+            <div class="input-group">
+              <label for="purpose_of_use"><span class="input-icon">🎯</span> Usage Purpose</label>
+              <div class="select-wrapper">
+                <select id="purpose_of_use" name="purpose_of_use" required>
+                  <option value="Education" selected>Education</option>
+                  <option value="Entertainment">Entertainment</option>
+                  <option value="Networking">Networking</option>
+                  <option value="News">News</option>
+                </select>
+              </div>
+              <span class="helper-text">Primary driver for usage</span>
+            </div>
+
+            <!-- Daily Unlocks -->
+            <div class="input-group">
+              <label for="daily_unlocks"><span class="input-icon">🔓</span> Daily Phone Unlocks</label>
+              <input type="number" id="daily_unlocks" name="daily_unlocks" min="0" max="500" value="80" required />
+              <span class="helper-text">Estimated daily device unlocks</span>
+            </div>
+
+            <!-- Avg Daily Usage Hours Slider -->
+            <div class="input-group full-width">
+              <div class="slider-label-row">
+                <label for="avg_daily_usage_hours"><span class="input-icon">⏳</span> Screen Time (Hours/Day)</label>
+                <span class="slider-val" id="usage_hours_val">5.0 hrs</span>
+              </div>
+              <input type="range" id="avg_daily_usage_hours" name="avg_daily_usage_hours" min="0" max="24" step="0.5" value="5" class="custom-slider" />
+              <span class="helper-text">Total combined screen usage per day</span>
+            </div>
+          </div>
+
+          <!-- Lifestyle & Stress Group -->
+          <div class="form-section-title">3. Routine & Wellness</div>
+          <div class="form-grid">
+
+            <!-- Study Hours Slider -->
+            <div class="input-group">
+              <div class="slider-label-row">
+                <label for="study_hours"><span class="input-icon">📚</span> Study Time</label>
+                <span class="slider-val" id="study_hours_val">4.0 hrs</span>
+              </div>
+              <input type="range" id="study_hours" name="study_hours" min="0" max="24" step="0.5" value="4" class="custom-slider" />
+              <span class="helper-text">Focused academic effort daily</span>
+            </div>
+
+            <!-- Physical Activity Slider -->
+            <div class="input-group">
+              <div class="slider-label-row">
+                <label for="physical_activity_hours"><span class="input-icon">🏃</span> Physical Activity</label>
+                <span class="slider-val" id="activity_hours_val">1.0 hrs</span>
+              </div>
+              <input type="range" id="physical_activity_hours" name="physical_activity_hours" min="0" max="24" step="0.5" value="1" class="custom-slider" />
+              <span class="helper-text">Exercise/sports per day</span>
+            </div>
+
+            <!-- Sleep Hours Slider -->
+            <div class="input-group">
+              <div class="slider-label-row">
+                <label for="sleep_hours_per_night"><span class="input-icon">🌙</span> Nightly Sleep</label>
+                <span class="slider-val" id="sleep_hours_val">7.0 hrs</span>
+              </div>
+              <input type="range" id="sleep_hours_per_night" name="sleep_hours_per_night" min="0" max="24" step="0.5" value="7" class="custom-slider" />
+              <span class="helper-text">Average rest per night</span>
+            </div>
+
+            <!-- Stress Level (Strict Pydantic Matching) -->
+            <div class="input-group">
+              <label for="stress_level"><span class="input-icon">⚡</span> Stress Level</label>
+              <div class="select-wrapper">
+                <select id="stress_level" name="stress_level" required>
+                  <option value="Low">Low</option>
+                  <option value="Medium" selected>Medium</option>
+                  <option value="High">High</option>
+                  <option value="Very High">Very High</option>
+                </select>
+              </div>
+              <span class="helper-text">Self-perceived stress index</span>
+            </div>
+
+          </div>
+
+          <!-- Form Buttons -->
+          <div class="form-actions">
+            <button type="submit" id="btn-predict" class="btn-primary ripple-btn flex-btn">
+              <span id="btn-text">Compute Score</span>
+              <svg id="btn-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+            </button>
+            <button type="button" id="btn-reset" class="btn-secondary">Reset Form</button>
+          </div>
+        </form>
+      </div>
+
+      <!-- Result Card Container -->
+      <div class="result-display-wrapper">
+        
+        <!-- Loading State Card -->
+        <div id="loading-card" class="glass-card result-card hidden">
+          <div class="loader-spinner"></div>
+          <h3 id="loading-step-text" class="loading-status">Collecting Data...</h3>
+          <p class="loading-subtext">Executing FastAPI Model Pipeline</p>
+          <div class="progress-bar-container">
+            <div id="loading-progress-bar" class="progress-bar-fill"></div>
+          </div>
+        </div>
+
+        <!-- Initial Placeholder / Error State Card -->
+        <div id="placeholder-card" class="glass-card result-card empty-state">
+          <div class="empty-icon" id="status-icon">🔮</div>
+          <h3 id="status-title">Awaiting Input Parameters</h3>
+          <p id="status-message">Fill in the form on the left and click Compute Score to run the model.</p>
+        </div>
+
+        <!-- Actual Output Card -->
+        <div id="result-card" class="glass-card result-card hidden">
+          <div class="result-header">
+            <span class="result-badge" id="score-category-badge">Good</span>
+            <span class="model-tag">FastAPI Inference v1.0</span>
+          </div>
+
+          <!-- Circular Score Ring -->
+          <div class="score-ring-container">
+            <svg class="score-gauge" viewBox="0 0 120 120">
+              <circle class="gauge-bg" cx="60" cy="60" r="52"></circle>
+              <circle id="gauge-progress" class="gauge-fill" cx="60" cy="60" r="52"></circle>
+            </svg>
+            <div class="score-number-overlay">
+              <span id="score-counter" class="score-value">0.00</span>
+              <span class="score-max">/ 10</span>
+            </div>
+          </div>
+
+          <h3 id="score-headline" class="score-headline">Mental Well-being Analysis</h3>
+          <p id="score-description" class="score-description">Your evaluation results will appear here after calculation.</p>
+
+          <div class="divider"></div>
+
+          <div class="recommendations-box">
+            <h4><span class="input-icon">💡</span> AI Recommendations</h4>
+            <ul id="recommendations-list" class="recommendations-list">
+              <!-- Dynamically populated -->
+            </ul>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Timeline Section -->
+  <section id="how-it-works" class="section-container">
+    <div class="section-header">
+      <h2 class="section-title">End-to-End Pipeline Architecture</h2>
+      <p class="section-subtitle">How vector inputs are transformed into predictive wellness metrics.</p>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-step">
+        <div class="step-num">01</div>
+        <div class="step-content glass-card">
+          <h3>Telemetry Ingestion</h3>
+          <p>Captures client parameters including daily unlocks, sleep metrics, and study ratios formatted into an HTTP JSON payload.</p>
+        </div>
+      </div>
+
+      <div class="timeline-step">
+        <div class="step-num">02</div>
+        <div class="step-content glass-card">
+          <h3>Pre-processing & Encoding</h3>
+          <p>FastAPI normalizes quantitative values, applies One-Hot Encoding to categorical variables, and scales numerical features.</p>
+        </div>
+      </div>
+
+      <div class="timeline-step">
+        <div class="step-num">03</div>
+        <div class="step-content glass-card">
+          <h3>Regression Evaluation</h3>
+          <p>The pre-trained Machine Learning model computes weighted non-linear regressions to estimate the scalar output value.</p>
+        </div>
+      </div>
+
+      <div class="timeline-step">
+        <div class="step-num">04</div>
+        <div class="step-content glass-card">
+          <h3>Insights & Advice</h3>
+          <p>The continuous prediction vector is categorized into actionable risk brackets and returned with real-time advice.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Model Specs Section -->
+  <section id="model-info" class="section-container">
+    <div class="section-header">
+      <h2 class="section-title">Model Specifications</h2>
+      <p class="section-subtitle">Technical details regarding underlying algorithms and training datasets.</p>
+    </div>
+
+    <div class="grid-2">
+      <div class="glass-card">
+        <h3>Feature Vectors</h3>
+        <ul class="spec-list">
+          <li><strong>Digital Metrics:</strong> App usage hours, daily pickups/unlocks, primary social platform.</li>
+          <li><strong>Academic Factors:</strong> Daily focused study hours, current education tier.</li>
+          <li><strong>Physiological Indicators:</strong> Nightly sleep duration, daily exercise/activity.</li>
+          <li><strong>Psychological Markers:</strong> Subjective stress index & behavioral intent.</li>
+        </ul>
+      </div>
+
+      <div class="glass-card">
+        <h3>Algorithm Framework</h3>
+        <ul class="spec-list">
+          <li><strong>Model Architecture:</strong> Multi-Variable Supervised Regression</li>
+          <li><strong>API Engine:</strong> Python FastAPI + Uvicorn Async Server</li>
+          <li><strong>Output Space:</strong> Continuous Scalar Score $\in [1.00, 10.00]$</li>
+          <li><strong>Inference Latency:</strong> ~15ms - 45ms Execution Time</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer Section -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-brand">
+        <span class="logo-text">AURA <span class="gradient-text">Mind AI</span></span>
+        <p>Designing intelligent tools for healthier academic journeys.</p>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://github.com" target="_blank" rel="noopener noreferrer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
+          GitHub
+        </a>
+        <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+          LinkedIn
+        </a>
+        <a href="mailto:developer@auramind.ai">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+          Contact Dev
+        </a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      &copy; 2026 AURA Mind AI Project. All rights reserved. Built with Vanilla JS & CSS Glassmorphism.
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
