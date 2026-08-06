@@ -141,7 +141,7 @@ function initFormHandling() {
     await runLoadingAnimation(loadingStepText, progressBar);
 
     try {
-      const response = await fetch("http://127.0.0.1:8000/predict", {
+      const response = await fetch("https://mental-health-score-predictor-j4c0.onrender.com", {
         method: "POST",
         headers: {
           "Content-Type": "application/json"
@@ -169,7 +169,7 @@ function initFormHandling() {
       
       showErrorCard(
         "Backend Connection Error",
-        `Could not reach FastAPI model on <code>http://127.0.0.1:8000/predict</code>.<br/><br/>
+        `Could not reach FastAPI model on <code>https://mental-health-score-predictor-j4c0.onrender.com</code>.<br/><br/>
          Verify that uvicorn is running and there are no schema mismatch issues.`
       );
     } finally {
